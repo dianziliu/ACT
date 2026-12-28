@@ -16,7 +16,11 @@ User reviews provide rich aspect-level signals that are crucial for modeling use
 
 ## 2. Quick Start🚀
 
-1. File Structure
+1. Dataset
+
+The collected aspect terms and aspect categories are available at https://drive.google.com/file/d/1FHARrwYkkNWucMGpGYeLSu7fHpDzoA74/view?usp=drive_link
+
+2. File Structure
 
 ```
 .\data [datasets]  
@@ -25,7 +29,7 @@ User reviews provide rich aspect-level signals that are crucial for modeling use
 .\src  
 ```
 
-2. extract aspect terms and categories.
+3. extract aspect terms and categories.
 
 ```sh
 python AspectTermExtraction/1_aspext_extractor.py
@@ -38,7 +42,7 @@ python AspectCategoryExtraction/run.py
 > [Note!] We use seta to calculate the review sentiment scores.
 > The package of seta needs to be used at the root user.
 
-3. training the model
+4. training the model
 
 ```sh
 python src/data_process.py
